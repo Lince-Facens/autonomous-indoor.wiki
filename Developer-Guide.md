@@ -7,7 +7,7 @@ If you are not familiar with git or git flow, visit the links below:
 
 **Developer rules:**
 
-1. Breaking build is a crime
+1. Breaking build is a crime.
 2. Rebase your development branch frequently and before sending for integration. Developers are responsible for re-rebasing, solve conflicts, and testing.
 3. Submit patches frequently, avoid large patch-sets.
 4. DO NOT commit on master branch. Create development branches for each feature.
